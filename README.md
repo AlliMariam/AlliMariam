@@ -41,6 +41,16 @@ A peer-reviewed automated tool that checks industrial sensor data for drift, mis
 
 ---
 
+
+#### [Volve Oil Field Production Anomaly Detection](https://github.com/AlliMariam/volve-production-analysis)
+Analyzed 8 years of production data from Equinor's Volve field to identify anomalous production behaviour. Flagged 382 anomalous production days across 7,624 operational days (5.0% field anomaly rate). Found that anomalies clustered in two phases: early-life volatility (2008-2010) and late-life unplanned shutdowns (2011-2014), with a brief recovery in 2015 indicating a well intervention before the final decline.
+ 
+**Result:** Well NO 15/9-F-12 H had the highest anomaly rate at 6.45% -- active for the entire field life (2008-2016)
+ 
+**Built with:** Python, Isolation Forest, Power BI, pandas
+ 
+---
+
 ### Tech Stack
 
 **Languages:** Python, SQL
