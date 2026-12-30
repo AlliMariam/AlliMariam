@@ -1,121 +1,78 @@
-Hii, I'm Mariam 
+### Hi, I'm Mariam
 
-I build predictive models for energy and healthcare systems, the kind where bad data actually costs money or puts people at risk
+I build tools that help energy companies monitor assets, forecast production, and make better decisions with their data.
 
-MSc Data Science @ Cardiff University 
-Business Analyst @ Rocialle Healthcare  
-Previously: Hydrological Engineer
+MSc Data Science & Analytics @ Cardiff University | Business Analyst @ Rocialle Healthcare | Previously: Hydrological Engineer
 
 ---
 
-## What I Do
+### What I'm working on
 
-I'm working on three things right now:
+**Energy asset analytics** - I'm building a portfolio of tools that mirror what asset management and production engineering teams actually use: surveillance dashboards, decline curve models, and well integrity systems. Each project uses real public datasets and solves a specific operational problem.
 
-**Energy systems** - My dissertation focused on why predictive maintenance projects fail in oil and gas. Turns out, it's almost always a data quality problem, not a modeling problem. I've been interviewing engineers at Shell, Chevron, and TotalEnergies to understand what actually breaks in production environments.
-
-**Healthcare operations** - At Rocialle, I build demand forecasting models for medical supply chains. The challenge isn't just predicting what hospitals need; it's doing it when your historical data includes random shocks and supply chain disruptions
-
-**Anomaly detection** - I like finding patterns that reveal operational problems early. Things like why oil wells suddenly stop producing, or why hospital admissions spike weeks before anyone expects winter pressure to hit.
-
-The common thread is understanding the business context behind the data. I don't just run models, I need to know why the data looks the way it does
+**Data quality in energy** - My MSc dissertation found that most predictive maintenance projects fail because of data quality, not poor models. I built an automated diagnostic framework that checks industrial sensor data before any ML work begins.
 
 ---
 
-## Tech Stack
+### Featured Projects
 
-**Languages:** Python, SQL  
-**Core libraries:** pandas, NumPy, scikit-learn, matplotlib, seaborn  
-**Learning:** XGBoost, advanced time series methods  
-**Visualization:** Power BI, Plotly  
-**Methods:** Random Forest, Isolation Forest, ARIMA, statistical testing and forecasting, time series analysis
+#### [Production Surveillance Dashboard](https://github.com/AlliMariam/production-surveillance-dashboard)
+A production monitoring system built on Equinor's Volve field dataset. Calculates daily KPIs (GOR, Water Cut, Production Efficiency), flags exceptions using rolling averages, and surfaces problems in a Power BI dashboard with drill-through capability.
 
----
-
-## Featured Projects
-
-### [Volve Oil Field Production Anomaly Detection](https://github.com/AlliMariam/volve-production-analysis)
-
-Unplanned downtime in North Sea oil operations can cost over $1M per day. I analyzed 8 years of production data from Equinor's Volve field to understand what anomalous production looks like
-
-**What I found:**
-- Flagged 382 anomalous production days across 7,624  operational days (5.0% field anomaly rate)
-- Well NO 15/9-F-12 H had the highest anomaly rate at 6.45% — active for the entire field life (2008–2016)
-- Anomalies clustered in two phases: early-life volatility (2008–2010) and late-life unplanned shutdowns (2011–2014)
-- Brief production recovery in 2015 indicates a well intervention before the final decline
-
-**Built with:** Python, Isolation Forest, Power BI, pandas
-
-**Key learning:** Understanding the domain matters as much as the model. I spent significant time learning how oil production actually works before the analysis made sense.
+**Built with:** Python, Power BI, star schema design
 
 ---
 
-### 🏥 [NHS A&E Demand Forecasting](https://github.com/AlliMariam/healthcare-resource-optimization)
+#### [Decline Curve Analysis & Reserves Valuation](https://github.com/AlliMariam/decline-curve-analysis)
+Fits Arps' hyperbolic decline curves to real North Dakota Bakken well data, forecasts future production to an economic limit, and calculates remaining reserves and NPV. Applied to 36 months of production data across 3,974 qualifying wells.
 
-Winter bed shortages cost the NHS hundreds of millions annually. I built a model to predict emergency admissions 6 months ahead using 10 years of NHS England data.
+**Result:** Valued a single Bakken well at $3.4M NPV (65,688 remaining barrels at $70/bbl, 10% discount rate)
 
-**Results:**
-- 85% accuracy in predicting admission volumes
-- Quantified winter surge: 20-25% higher than summer baseline
-- Identified regional variation: Northern England peaks 4 weeks earlier than the South
-
-**Built with:** Python, Random Forest, time series feature engineering
-
-**Impact:** The model shows winter pressure is predictable - we just need to act on the forecasts.
+**Built with:** Python, SciPy (curve fitting), pandas, Matplotlib
 
 ---
 
-### [Data Readiness Diagnostic Framework For Predictive Maintenance In The Oil & Gas Sector](https://github.com/AlliMariam/data_readiness_tool)
+#### [Data Readiness Diagnostic Framework for Predictive Maintenance](https://github.com/AlliMariam/data-readiness-framework)
+A peer-reviewed automated tool that checks industrial sensor data for drift, missing patterns, timestamp inconsistencies, and feature correlation breakdown -- the issues that cause predictive maintenance models to fail in production environments.
 
-Most predictive maintenance projects fail because of data quality issues, not poor models. I'm building an automated diagnostic tool that checks industrial sensor data before any ML work begins.
+**Tested on:** NASA C-MAPSS turbofan degradation dataset
 
-**The problem:** Engineers at Shell, Chevron, and TotalEnergies all described the same issue: they can't trust their sensor data enough to deploy predictive models confidently.
-
-**What the tool does:**  
-Runs automated checks for sensor drift, missing data patterns, timestamp inconsistencies, and feature correlation breakdown.
-
-**Testing on:** NASA C-MAPSS turbofan degradation dataset
-
-**Built with:** Python, statistical testing, pandas, NumPy, scipy
-
-**Timeline:** Completed in May 2026. Now open-source
+**Built with:** Python, statistical testing, pandas, NumPy, SciPy
 
 ---
 
-## Background
+### Tech Stack
 
-I started as a hydrological engineer in Nigeria, building flood prediction models to help communities prepare for seasonal flooding. That work taught me something important: good data can prevent disasters. Bad data wastes resources and puts people at risk.
-
-When I moved into data science, I wanted to keep working on problems that mattered. Not optimizing ad clicks or recommending products, but keeping industrial equipment from failing, making sure hospitals have enough capacity when they need it, and helping companies stop wasting money on maintenance that doesn't work.
-
----
-
-## Other Work
-
-**Civitas Realty** (Nigeria, 2023-2024)  
-Built Power BI dashboards that reduced decision-making time by 40%. Created a lead scoring model that improved marketing ROI by 17%. The real estate investment team used both daily.
-
-**Bipsync** (Cardiff, 2025)  
-Built sales demo dashboards and tracked product features against revenue. Helped bridge the gap between what engineering built and what actually drove business value.
-
-**Rocialle Healthcare** (Cardiff, Current)  
-Building demand forecasting frameworks for medical supply inventory. Working with lumpy demand patterns across different product categories.
+**Languages:** Python, SQL
+**Libraries:** pandas, NumPy, SciPy, scikit-learn, Matplotlib, seaborn
+**Visualization:** Power BI, Plotly
+**Methods:** Decline curve analysis, time series forecasting, statistical testing, anomaly detection
 
 ---
 
-## Currently
+### Background
 
-Completed my MSc in Data Science and am building out this portfolio. I'm also writing about data science topics on LinkedIn that don't get enough attention - things like why missing sensor data can be more valuable than present data, or how a 99% accurate model can be completely useless.
+I started as a hydrological engineer, building flood prediction models to help communities prepare for seasonal flooding. That work taught me that good data can prevent disasters, and bad data wastes resources and puts people at risk.
 
-I'm looking for mid-level data analyst/business analyst roles where domain expertise matters. Specifically in energy, healthcare, or any industry where getting the data right has real consequences.
-
-Based in Cardiff, Wales. Open to the UK, Nigeria, the Middle East, or remote opportunities.
+When I moved into data science, I wanted to keep working on problems that mattered. Like keeping industrial equipment from failing, making sure hospitals have enough capacity when they need it, and helping companies stop wasting money on maintenance that doesn't work.
 
 ---
 
-## Connect
+### Other Experience
 
-I'm always interested in talking about energy analytics, healthcare operations, data quality challenges, or career transitions from engineering to data science.
+**Civitas Realty** (Nigeria, 2023-2024) -- Built Power BI dashboards that reduced decision-making time by 40%. Created a lead scoring model that improved marketing ROI by 17%.
+
+**Bipsync** (Cardiff, 2025) -- Built sales demo dashboards and tracked product features against revenue. Helped bridge the gap between what engineering built and what actually drove business value.
+
+**Rocialle Healthcare** (Cardiff, Current) -- Building demand forecasting frameworks for medical supply inventory across a large SKU portfolio.
+
+---
+
+### Connect
+
+I'm always interested in talking about energy analytics, production operations, data quality challenges, or career transitions from engineering to data science.
+
+Based in Cardiff, Wales. Open to the UK, Africa, the Middle East, or remote opportunities.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariam-olushola-alli/)  
 [![Portfolio](https://img.shields.io/badge/Portfolio-View%20Work-000000?style=for-the-badge&logo=notion&logoColor=white)](https://mariam-alli.notion.site/Mariam-Alli-3610ca32a7fa4b4da39dada58aa7e0ab)  
@@ -123,4 +80,4 @@ I'm always interested in talking about energy analytics, healthcare operations, 
 
 ---
 
-**Working on something in energy or healthcare data? Feel free to reach out.**
+**Working on something in energy? Feel free to reach out.**
